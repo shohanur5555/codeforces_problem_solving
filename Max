@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main(){
+    int number;
+    scanf("%d",&number);
+
+    int value,max=0;
+    for(int i=1;i<=number;i++){
+        scanf("%d",&value);
+
+            if(max<value){
+                max = value;
+            }
+        
+    }
+    printf("%d",max);
+}
