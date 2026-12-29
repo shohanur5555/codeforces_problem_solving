@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main(){
+     char value;
+     scanf("%c",&value);
+
+    if(value<'z'){
+       value= value+1;
+        printf("%c",value);
+    } 
+    else if(value == 'z'){
+       value =  value-25;
+        printf("%c",value);
+    }
+}
